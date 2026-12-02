@@ -39,7 +39,7 @@ Além disso, o menu **valida a entrada**: letras, campos vazios ou números fora
 
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/TrueBrick/agenda-contatos-cli.git
+git clone https://github.com/rgoliveira-dev/agenda-contatos-cli.git
 
 # 2. Entrar na pasta do projeto
 cd agenda-contatos-cli
@@ -129,5 +129,5 @@ Mais detalhes sobre estrutura, fluxo e decisões em [ARQUITETURA.md](ARQUITETURA
 
 **Rodrigo Oliveira** - Engenheiro de Software · FIAP
 
-[![GitHub](https://img.shields.io/badge/GitHub-TrueBrick-181717?style=flat-square&logo=github)](https://github.com/TrueBrick)
+[![GitHub](https://img.shields.io/badge/GitHub-rgoliveira--dev-181717?style=flat-square&logo=github)](https://github.com/rgoliveira-dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo%20Oliveira-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rodrigo-oliveira-a923b8412/)
